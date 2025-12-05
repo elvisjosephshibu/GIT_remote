@@ -1,0 +1,7 @@
+﻿Date	Time	Severity	PID	TID	Function	Message
+05-12-2025	17:11:51.051	 INFO	 69052	 63388	DllMain	"DLL_PROCESS_ATTACH Thu Jan  2 23:38:14 2025 11.3.2440.11"
+05-12-2025	17:11:51.053	 INFO	 69052	 71712	LateInitialization	"Intialization..."
+05-12-2025	17:11:51.055	 INFO	 69052	 71712	LateInitialization	"Exe = C:\Program Files\Git\usr\bin\nano.exe"
+05-12-2025	17:11:51.057	 INFO	 69052	 71712	LateInitialization	"IsExplorer = 0"
+05-12-2025	17:11:51.059	 INFO	 69052	 71712	Edlp::Path::InitializeExcludedPathPatterns	"Windows drive = C:"
+05-12-2025	17:11:51.062	 INFO	 69052	 71712	LateInitialization	"Intialization finished"

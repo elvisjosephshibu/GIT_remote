@@ -1,0 +1,24 @@
+﻿Date	Time	Severity	PID	TID	Function	Message
+05-12-2025	17:11:51.011	 INFO	 69052	 72420	DllMain	"DLL_PROCESS_ATTACH Thu Jan  2 23:38:14 2025 11.3.2440.11"
+05-12-2025	17:11:51.015	 INFO	 69052	 72420	DllMain	"PROCESS ATTACHED"
+05-12-2025	17:11:51.017	 INFO	 69052	 74896	LateInitialization	"Intialization..."
+05-12-2025	17:11:51.019	 INFO	 69052	 74896	LoadDisplayDevicesName	"DisplayDevices : "
+05-12-2025	17:11:51.020	 INFO	 69052	 74896	LoadDisplayDevicesName	"\\.\DISPLAY6"
+05-12-2025	17:11:51.021	 INFO	 69052	 74896	LoadDisplayDevicesName	"\\.\DISPLAY7"
+05-12-2025	17:11:51.023	 INFO	 69052	 74896	LoadDisplayDevicesName	"\\.\DISPLAY8"
+05-12-2025	17:11:51.024	 INFO	 69052	 74896	LoadDisplayDevicesName	"\\.\DISPLAY9"
+05-12-2025	17:11:51.030	ERROR	 69052	 74896	LateInitialization	"std::exception caught = GetFileVersionInfoSizeW failed with 1813
+"
+05-12-2025	17:11:51.032	 INFO	 69052	 74896	LateInitialization	"Exe = C:\Program Files\Git\usr\bin\nano.exe
+ProductName = 
+FileDescription = 
+ShadowFolder = %LOCALAPPDATA%\EndpointDLP\print-shadow
+ParsingMode = Hybrid
+DeletePrinterShadowFiles = 1
+PrinterUseDisplayDevicesList = 0
+EnablePrinterEscapeProcessing = 1
+EnableWatermarkForAll = 0
+MaxPrintPages = 4294967295
+GdiPlusToken = 538042984
+ExcludedEscapes = 4117, 37, 4118, 4115, 4121, "
+05-12-2025	17:11:51.033	 INFO	 69052	 74896	LateInitialization	"Intialization finished"
