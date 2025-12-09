@@ -22,3 +22,26 @@ MaxPrintPages = 4294967295
 GdiPlusToken = 538042984
 ExcludedEscapes = 4117, 37, 4118, 4115, 4121, "
 05-12-2025	17:11:51.033	 INFO	 69052	 74896	LateInitialization	"Intialization finished"
+09-12-2025	19:07:21.975	 INFO	 74216	 87936	DllMain	"DLL_PROCESS_ATTACH Thu Jan  2 23:38:14 2025 11.3.2440.11"
+09-12-2025	19:07:21.980	 INFO	 74216	 87936	DllMain	"PROCESS ATTACHED"
+09-12-2025	19:07:21.981	 INFO	 74216	 86272	LateInitialization	"Intialization..."
+09-12-2025	19:07:21.983	 INFO	 74216	 86272	LoadDisplayDevicesName	"DisplayDevices : "
+09-12-2025	19:07:21.984	 INFO	 74216	 86272	LoadDisplayDevicesName	"\\.\DISPLAY1"
+09-12-2025	19:07:21.986	 INFO	 74216	 86272	LoadDisplayDevicesName	"\\.\DISPLAY2"
+09-12-2025	19:07:21.988	 INFO	 74216	 86272	LoadDisplayDevicesName	"\\.\DISPLAY3"
+09-12-2025	19:07:21.990	 INFO	 74216	 86272	LoadDisplayDevicesName	"\\.\DISPLAY4"
+09-12-2025	19:07:21.995	ERROR	 74216	 86272	LateInitialization	"std::exception caught = GetFileVersionInfoSizeW failed with 1813
+"
+09-12-2025	19:07:21.996	 INFO	 74216	 86272	LateInitialization	"Exe = C:\Program Files\Git\usr\bin\nano.exe
+ProductName = 
+FileDescription = 
+ShadowFolder = %LOCALAPPDATA%\EndpointDLP\print-shadow
+ParsingMode = Hybrid
+DeletePrinterShadowFiles = 1
+PrinterUseDisplayDevicesList = 0
+EnablePrinterEscapeProcessing = 1
+EnableWatermarkForAll = 0
+MaxPrintPages = 4294967295
+GdiPlusToken = 890579906
+ExcludedEscapes = 4117, 37, 4118, 4115, 4121, "
+09-12-2025	19:07:21.998	 INFO	 74216	 86272	LateInitialization	"Intialization finished"
