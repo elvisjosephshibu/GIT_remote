@@ -367,3 +367,49 @@ MaxPrintPages = 4294967295
 GdiPlusToken = 1721638312
 ExcludedEscapes = 4117, 37, 4118, 4115, 4121, "
 19-12-2025	09:58:08.580	 INFO	144628	138000	LateInitialization	"Intialization finished"
+19-12-2025	15:36:59.260	 INFO	161612	154696	DllMain	"DLL_PROCESS_ATTACH Thu Jan  2 23:38:14 2025 11.3.2440.11"
+19-12-2025	15:36:59.266	 INFO	161612	154696	DllMain	"PROCESS ATTACHED"
+19-12-2025	15:36:59.268	 INFO	161612	153884	LateInitialization	"Intialization..."
+19-12-2025	15:36:59.271	 INFO	161612	153884	LoadDisplayDevicesName	"DisplayDevices : "
+19-12-2025	15:36:59.273	 INFO	161612	153884	LoadDisplayDevicesName	"\\.\DISPLAY1"
+19-12-2025	15:36:59.275	 INFO	161612	153884	LoadDisplayDevicesName	"\\.\DISPLAY2"
+19-12-2025	15:36:59.277	 INFO	161612	153884	LoadDisplayDevicesName	"\\.\DISPLAY3"
+19-12-2025	15:36:59.278	 INFO	161612	153884	LoadDisplayDevicesName	"\\.\DISPLAY4"
+19-12-2025	15:36:59.283	ERROR	161612	153884	LateInitialization	"std::exception caught = GetFileVersionInfoSizeW failed with 1813
+"
+19-12-2025	15:36:59.284	 INFO	161612	153884	LateInitialization	"Exe = C:\Program Files\Git\usr\bin\bash.exe
+ProductName = 
+FileDescription = 
+ShadowFolder = %LOCALAPPDATA%\EndpointDLP\print-shadow
+ParsingMode = Hybrid
+DeletePrinterShadowFiles = 1
+PrinterUseDisplayDevicesList = 0
+EnablePrinterEscapeProcessing = 1
+EnableWatermarkForAll = 0
+MaxPrintPages = 4294967295
+GdiPlusToken = 1741968953
+ExcludedEscapes = 4117, 37, 4118, 4115, 4121, "
+19-12-2025	15:36:59.286	 INFO	161612	153884	LateInitialization	"Intialization finished"
+19-12-2025	15:37:54.933	 INFO	137676	146920	DllMain	"DLL_PROCESS_ATTACH Thu Jan  2 23:38:14 2025 11.3.2440.11"
+19-12-2025	15:37:54.939	 INFO	137676	146920	DllMain	"PROCESS ATTACHED"
+19-12-2025	15:37:54.941	 INFO	137676	160896	LateInitialization	"Intialization..."
+19-12-2025	15:37:54.942	 INFO	137676	160896	LoadDisplayDevicesName	"DisplayDevices : "
+19-12-2025	15:37:54.944	 INFO	137676	160896	LoadDisplayDevicesName	"\\.\DISPLAY1"
+19-12-2025	15:37:54.945	 INFO	137676	160896	LoadDisplayDevicesName	"\\.\DISPLAY2"
+19-12-2025	15:37:54.946	 INFO	137676	160896	LoadDisplayDevicesName	"\\.\DISPLAY3"
+19-12-2025	15:37:54.948	 INFO	137676	160896	LoadDisplayDevicesName	"\\.\DISPLAY4"
+19-12-2025	15:37:54.954	ERROR	137676	160896	LateInitialization	"std::exception caught = GetFileVersionInfoSizeW failed with 1813
+"
+19-12-2025	15:37:54.956	 INFO	137676	160896	LateInitialization	"Exe = C:\Program Files\Git\usr\bin\bash.exe
+ProductName = 
+FileDescription = 
+ShadowFolder = %LOCALAPPDATA%\EndpointDLP\print-shadow
+ParsingMode = Hybrid
+DeletePrinterShadowFiles = 1
+PrinterUseDisplayDevicesList = 0
+EnablePrinterEscapeProcessing = 1
+EnableWatermarkForAll = 0
+MaxPrintPages = 4294967295
+GdiPlusToken = 1742024625
+ExcludedEscapes = 4117, 37, 4118, 4115, 4121, "
+19-12-2025	15:37:54.959	 INFO	137676	160896	LateInitialization	"Intialization finished"
