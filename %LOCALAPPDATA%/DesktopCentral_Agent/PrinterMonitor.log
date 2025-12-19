@@ -298,3 +298,72 @@ MaxPrintPages = 4294967295
 GdiPlusToken = 1507724015
 ExcludedEscapes = 4117, 37, 4118, 4115, 4121, "
 16-12-2025	22:32:56.659	 INFO	131420	106012	LateInitialization	"Intialization finished"
+16-12-2025	22:45:56.348	 INFO	125900	126428	DllMain	"DLL_PROCESS_ATTACH Thu Jan  2 23:38:14 2025 11.3.2440.11"
+16-12-2025	22:45:56.355	 INFO	125900	126428	DllMain	"PROCESS ATTACHED"
+16-12-2025	22:45:56.357	 INFO	125900	128200	LateInitialization	"Intialization..."
+16-12-2025	22:45:56.359	 INFO	125900	128200	LoadDisplayDevicesName	"DisplayDevices : "
+16-12-2025	22:45:56.362	 INFO	125900	128200	LoadDisplayDevicesName	"\\.\DISPLAY1"
+16-12-2025	22:45:56.364	 INFO	125900	128200	LoadDisplayDevicesName	"\\.\DISPLAY2"
+16-12-2025	22:45:56.366	 INFO	125900	128200	LoadDisplayDevicesName	"\\.\DISPLAY3"
+16-12-2025	22:45:56.368	 INFO	125900	128200	LoadDisplayDevicesName	"\\.\DISPLAY4"
+16-12-2025	22:45:56.377	ERROR	125900	128200	LateInitialization	"std::exception caught = GetFileVersionInfoSizeW failed with 1813
+"
+16-12-2025	22:45:56.379	 INFO	125900	128200	LateInitialization	"Exe = C:\Program Files\Git\usr\bin\bash.exe
+ProductName = 
+FileDescription = 
+ShadowFolder = %LOCALAPPDATA%\EndpointDLP\print-shadow
+ParsingMode = Hybrid
+DeletePrinterShadowFiles = 1
+PrinterUseDisplayDevicesList = 0
+EnablePrinterEscapeProcessing = 1
+EnableWatermarkForAll = 0
+MaxPrintPages = 4294967295
+GdiPlusToken = 1508503734
+ExcludedEscapes = 4117, 37, 4118, 4115, 4121, "
+16-12-2025	22:45:56.381	 INFO	125900	128200	LateInitialization	"Intialization finished"
+19-12-2025	09:56:37.925	 INFO	152724	150084	DllMain	"DLL_PROCESS_ATTACH Thu Jan  2 23:38:14 2025 11.3.2440.11"
+19-12-2025	09:56:37.930	 INFO	152724	150084	DllMain	"PROCESS ATTACHED"
+19-12-2025	09:56:37.932	 INFO	152724	144956	LateInitialization	"Intialization..."
+19-12-2025	09:56:37.934	 INFO	152724	144956	LoadDisplayDevicesName	"DisplayDevices : "
+19-12-2025	09:56:37.936	 INFO	152724	144956	LoadDisplayDevicesName	"\\.\DISPLAY1"
+19-12-2025	09:56:37.937	 INFO	152724	144956	LoadDisplayDevicesName	"\\.\DISPLAY2"
+19-12-2025	09:56:37.939	 INFO	152724	144956	LoadDisplayDevicesName	"\\.\DISPLAY3"
+19-12-2025	09:56:37.941	 INFO	152724	144956	LoadDisplayDevicesName	"\\.\DISPLAY4"
+19-12-2025	09:56:37.947	ERROR	152724	144956	LateInitialization	"std::exception caught = GetFileVersionInfoSizeW failed with 1813
+"
+19-12-2025	09:56:37.949	 INFO	152724	144956	LateInitialization	"Exe = C:\Program Files\Git\usr\bin\nano.exe
+ProductName = 
+FileDescription = 
+ShadowFolder = %LOCALAPPDATA%\EndpointDLP\print-shadow
+ParsingMode = Hybrid
+DeletePrinterShadowFiles = 1
+PrinterUseDisplayDevicesList = 0
+EnablePrinterEscapeProcessing = 1
+EnableWatermarkForAll = 0
+MaxPrintPages = 4294967295
+GdiPlusToken = 1721547671
+ExcludedEscapes = 4117, 37, 4118, 4115, 4121, "
+19-12-2025	09:56:37.951	 INFO	152724	144956	LateInitialization	"Intialization finished"
+19-12-2025	09:58:08.560	 INFO	144628	109956	DllMain	"DLL_PROCESS_ATTACH Thu Jan  2 23:38:14 2025 11.3.2440.11"
+19-12-2025	09:58:08.564	 INFO	144628	109956	DllMain	"PROCESS ATTACHED"
+19-12-2025	09:58:08.566	 INFO	144628	138000	LateInitialization	"Intialization..."
+19-12-2025	09:58:08.567	 INFO	144628	138000	LoadDisplayDevicesName	"DisplayDevices : "
+19-12-2025	09:58:08.569	 INFO	144628	138000	LoadDisplayDevicesName	"\\.\DISPLAY1"
+19-12-2025	09:58:08.570	 INFO	144628	138000	LoadDisplayDevicesName	"\\.\DISPLAY2"
+19-12-2025	09:58:08.571	 INFO	144628	138000	LoadDisplayDevicesName	"\\.\DISPLAY3"
+19-12-2025	09:58:08.573	 INFO	144628	138000	LoadDisplayDevicesName	"\\.\DISPLAY4"
+19-12-2025	09:58:08.577	ERROR	144628	138000	LateInitialization	"std::exception caught = GetFileVersionInfoSizeW failed with 1813
+"
+19-12-2025	09:58:08.578	 INFO	144628	138000	LateInitialization	"Exe = C:\Program Files\Git\usr\bin\nano.exe
+ProductName = 
+FileDescription = 
+ShadowFolder = %LOCALAPPDATA%\EndpointDLP\print-shadow
+ParsingMode = Hybrid
+DeletePrinterShadowFiles = 1
+PrinterUseDisplayDevicesList = 0
+EnablePrinterEscapeProcessing = 1
+EnableWatermarkForAll = 0
+MaxPrintPages = 4294967295
+GdiPlusToken = 1721638312
+ExcludedEscapes = 4117, 37, 4118, 4115, 4121, "
+19-12-2025	09:58:08.580	 INFO	144628	138000	LateInitialization	"Intialization finished"
